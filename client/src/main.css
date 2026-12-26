@@ -1,0 +1,447 @@
+
+@import "tailwindcss";
+* {
+    box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+    min-height: 100%;
+    margin: 0;
+    background-color: black;
+}
+
+body {
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+button {
+    cursor: pointer;
+}
+
+button:disabled {
+    cursor: not-allowed;
+    opacity: 0.6;
+}
+
+/* Page layout */
+.page-container {
+    width: 100%;
+    min-height: 100vh;
+    padding: 24px;
+    background-color: black;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* Header */
+.page-header {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px 20px;
+    margin-bottom: 28px;
+    background-color: black;
+    border: 1px solid #333;
+    border-radius: 8px;
+}
+
+.page-title {
+    margin: 0;
+    color: white;
+    font-size: 24px;
+}
+
+/* Checkout card */
+.checkout-section {
+    width: 100%;
+    max-width: 450px;
+    margin: auto;
+    padding: 28px;
+    text-align: center;
+    background-color: black;
+    border: 1px solid #333;
+    border-radius: 10px;
+}
+
+/* Booking details */
+.checkoutitems {
+    width: 100%;
+    margin-bottom: 28px;
+    text-align: center;
+}
+
+.checkoutitems h2 {
+    color: white;
+    font-size: 22px;
+    margin-bottom: 24px;
+}
+
+.checkoutitems p {
+    color: white;
+    margin: 16px 0;
+    overflow-wrap: anywhere;
+}
+
+/* Buttons */
+.action-button {
+    display: block;
+    width: 100%;
+    min-height: 46px;
+    padding: 12px 16px;
+    margin: 16px 0 0;
+    border-radius: 6px;
+    font-weight: 600;
+}
+
+.action-button:hover {
+    filter: brightness(1.1);
+}
+
+/* Booking seats */
+.seatgrid {
+    display: grid;
+    grid-template-columns: repeat(20, 48px);
+    gap: 12px;
+    justify-content: center;
+    width: 100%;
+    margin: 24px 0;
+    overflow-x: auto;
+}
+
+.seatgrid > button {
+    width: 48px;
+    height: 42px;
+    padding: 0;
+    font-size: 14px;
+    border-radius: 6px;
+}
+
+.seat {
+    background: #292929;
+    color: white;
+    border: 1px solid #555;
+}
+
+.seatselected {
+    background: #0d6efd;
+    color: white;
+    border: 1px solid #0d6efd;
+}
+
+.seatdisabled {
+    background: #555;
+    color: #aaa;
+    border: 1px solid #555;
+}
+
+.mybookedseat {
+    background: #198754;
+    color: white;
+    border: 1px solid #198754;
+}
+
+/* Admin seat form */
+.seat-form {
+    width: 100%;
+    max-width: 360px;
+    margin-bottom: 24px;
+}
+
+.seat-form label {
+    display: block;
+    margin-bottom: 8px;
+    color: white;
+}
+
+.form-control {
+    width: 100%;
+    padding: 10px 12px;
+    border-radius: 6px;
+}
+
+/* Success and cancellation pages */
+.success-title {
+    color: #28a745;
+}
+
+.cancel-title {
+    color: #ff5252;
+}
+
+/* Smaller screens */
+@media (max-width: 600px) {
+    .page-container {
+        padding: 12px;
+    }
+
+    .page-header {
+        padding: 12px;
+    }
+
+    .page-title {
+        font-size: 20px;
+    }
+
+    .checkout-section {
+        padding: 20px 16px;
+    }
+
+    .checkoutitems h2 {
+        font-size: 19px;
+    }
+
+    .seatgrid {
+        justify-content: start;
+        gap: 8px;
+    }
+}
+
+
+/* Success and Cancel pages */
+.status-page {
+    min-height: 100vh;
+    width: 100%;
+    padding: 24px;
+    background-color: black;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.status-card {
+    width: 100%;
+    max-width: 450px;
+    padding: 36px 28px;
+    background-color: black;
+    border: 1px solid #333;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.status-card h2 {
+    margin-bottom: 20px;
+    font-size: 26px;
+}
+
+.status-card p {
+    color: white;
+    margin-bottom: 28px;
+}
+
+.status-card button {
+    min-width: 180px;
+    padding: 11px 22px;
+    border-radius: 6px;
+}
+
+@media (max-width: 480px) {
+    .status-page {
+        padding: 16px;
+    }
+
+    .status-card {
+        padding: 28px 18px;
+    }
+
+    .status-card h2 {
+        font-size: 22px;
+    }
+}
+
+
+.booking-content {
+    width: 100%;
+    max-width: 1100px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.booking-content h2 {
+    color: white;
+    text-align: center;
+    margin-bottom: 24px;
+}
+
+.booking-summary {
+    width: 100%;
+    max-width: 450px;
+    margin: 24px auto 0;
+    text-align: center;
+}
+
+.booking-summary p {
+    margin-bottom: 20px;
+    color: white;
+}
+
+.seat-form {
+    margin: 0 auto;
+}
+
+
+html,
+body,
+#root {
+    min-height: 100%;
+    height: auto;
+    overflow-x: hidden;
+}
+
+.page-container {
+    min-height: 100vh;
+    height: auto;
+    overflow: visible;
+    align-items: center;
+}
+
+.booking-content {
+    min-width: 0;
+    overflow: visible;
+}
+
+.seatgrid {
+    display: grid;
+    grid-template-columns: repeat(20, 48px);
+    gap: 12px;
+    justify-content: start;
+    width: 100%;
+    max-width: 100%;
+    overflow-x: auto;
+    overflow-y: hidden;
+    padding: 8px 4px 16px;
+    margin: 24px 0;
+}
+
+.booking-summary {
+    margin: 24px auto 0;
+}
+
+
+/* Profile page */
+.profile-page {
+    min-height: 100vh;
+    padding: 30px 20px;
+    background: black;
+    color: white;
+}
+
+.profile-info,
+.bookedseats {
+    width: 100%;
+    max-width: 600px;
+    margin: 20px auto;
+    padding: 24px;
+    border: 1px solid #333;
+    border-radius: 10px;
+    background: #111;
+}
+
+.userinfo {
+    margin: 14px 0;
+    font-size: 16px;
+    overflow-wrap: anywhere;
+}
+
+.profileseats {
+    font-size: 22px;
+    margin-bottom: 16px;
+}
+
+@media (max-width: 600px) {
+    .profile-page {
+        padding: 16px 12px;
+    }
+}
+
+
+.profile-button {
+    background: #222;
+    color: white;
+    border: 1px solid #555;
+    border-radius: 6px;
+    padding: 10px 14px;
+    cursor: pointer;
+}
+
+.profile-button:hover {
+    background: #333;
+}
+
+
+.admin-sidebar {
+    width: 240px;
+    padding: 24px;
+    background: #e8eafc;
+    border: 1px solid #d4d8f5;
+    border-radius: 14px;
+    color: #292d55;
+    flex-shrink: 0;
+}
+
+.admin-sidebar h2 {
+    font-size: 20px;
+    font-weight: 700;
+    margin-bottom: 22px;
+}
+
+.sidebar-stat {
+    padding: 14px;
+    margin-bottom: 14px;
+    background: #ffffff;
+    border-radius: 10px;
+}
+
+.sidebar-stat p {
+    margin: 0 0 6px;
+    font-size: 14px;
+    color: #62688b;
+}
+
+.sidebar-stat h3 {
+    margin: 0;
+    font-size: 28px;
+    font-weight: 700;
+    color: #454bb0;
+}
+.admin-layout {
+    display: flex;
+    align-items: flex-start;
+    gap: 24px;
+    width: 100%;
+}
+
+.admin-sidebar {
+    width: 280px;
+    flex-shrink: 0;
+}
+
+.booking-content {
+    flex: 1;
+    min-width: 0;
+}
+
+.seatgrid {
+    max-width: 100%;
+    overflow-x: auto;
+}
+
+@media (max-width: 768px) {
+    .admin-layout {
+        flex-direction: column;
+    }
+
+    .admin-sidebar {
+        width: 100%;
+    }
+
+    .booking-content {
+        width: 100%;
+    }
+}
